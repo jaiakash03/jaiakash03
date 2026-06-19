@@ -46,7 +46,7 @@ I'm interested in:
 
 ## 📫 Get In Touch
 
-- **Email:** [your-email@example.com](mailto:your-email@example.com)
+- **Email:** [E-mail](jaiakasha5@gmail.com)
 - **LinkedIn:** [Your LinkedIn Profile](#)
 - **Twitter:** [@YourHandle](#)
 - **Portfolio:** [your-portfolio.com](#)
